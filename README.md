@@ -5,6 +5,11 @@ Plataforma de detección de anomalías en tiempo real utilizando Apache Kafka, A
 ---
 
 ## Arquitectura
+<p align="center">
+  <img src="docs/arquitectura.png" alt="Arquitectura de la solución" width="900"/>
+</p>
+
+La solución implementa una arquitectura orientada a eventos donde un productor Python genera telemetría que es procesada en tiempo real por Apache Flink. Las anomalías detectadas son publicadas en Kafka y posteriormente consumidas para generar notificaciones por correo electrónico.
 
 ## Objetivo
 
@@ -268,6 +273,26 @@ La solución permite:
 ✅ Notificación mediante correo electrónico.
 
 ---
+## Evidencias
+### Kafka Topics
+
+docs/kafka-topics.png
+
+### Apache Flink
+
+docs/flink-job.png
+
+### Alertas en Kafka
+
+docs/kafka-alertas.png
+
+### Notificación en consola
+
+docs/alerta-consola.png
+
+### Notificación recibida por correo
+
+docs/email-alerta.png
 
 ## Mejoras Futuras
 
