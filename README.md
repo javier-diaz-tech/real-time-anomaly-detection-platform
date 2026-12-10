@@ -276,23 +276,39 @@ La solución permite:
 ## Evidencias
 ### Kafka Topics
 
-docs/kafka-topics.png
+<p align="center">
+  <img src="docs/kafka-topics.png" alt="Arquitectura de la solución" width="900"/>
+</p>
 
 ### Apache Flink
 
-docs/flink-job.png
+<p align="center">
+  <img src="docs/flink-job.png" alt="Arquitectura de la solución" width="900"/>
+</p>
+
+### Eventos en kafka
+
+<p align="center">
+  <img src="docs/kafka-topic-eventos.png" alt="Arquitectura de la solución" width="900"/>
+</p>
 
 ### Alertas en Kafka
 
-docs/kafka-alertas.png
+<p align="center">
+  <img src="docs/kafka-topic-alertas.png" alt="Arquitectura de la solución" width="900"/>
+</p>
 
 ### Notificación en consola
 
-docs/alerta-consola.png
+<p align="center">
+  <img src="docs/alerta-consola.png" alt="Arquitectura de la solución" width="900"/>
+</p>
 
 ### Notificación recibida por correo
 
-docs/email-alerta.png
+<p align="center">
+  <img src="docs/alerta-email.png" alt="Arquitectura de la solución" width="900"/>
+</p>
 
 ## Mejoras Futuras
 
